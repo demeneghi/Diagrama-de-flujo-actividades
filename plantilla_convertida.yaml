@@ -1,0 +1,888 @@
+# Programación de Actividades del Cultivo
+# Convertido desde XML
+# Estructura: eta (etapa) -> sem (objeto) -> array de actividades
+# Sintaxis: eta=etapa, sem={semana: [actividades]}, act=actividad, cod=código, met=metodo, tra=tratamientos, dep=dependencia, hol=holgura, pro=productos
+# Las repeticiones se calculan automáticamente
+
+- eta: establecimiento
+  sem:
+    00:
+      - act: PLANTEO
+        cod: 100
+        met: manual
+        tra: []
+        dep: null
+        hol: null
+        pro: []
+
+    02:
+      - act: DRENCH
+        cod: 101
+        met: drench
+        tra: [nutricion, plagas, enfermedades]
+        dep: 100
+        hol: 2w
+        pro: []
+
+    04:
+      - act: SOLIDA STAR
+        cod: 102
+        met: edafica
+        tra: [nutricion]
+        dep: 100
+        hol: 4w
+        pro: []
+
+    08:
+      - act: PODA
+        cod: 103
+        met: manual
+        tra: [estimulacion]
+        dep: 100
+        hol: 8w
+        pro: []
+
+      - act: DRENCH
+        cod: 104
+        met: drench
+        tra: [nutricion, plagas, enfermedades]
+        dep: 101
+        hol: 6w
+        pro: []
+
+    09:
+      - act: FOLIAR COBRE
+        cod: 105
+        met: foliar
+        tra: [enfermedades, nutricion]
+        dep: 103
+        hol: 1w
+        pro: []
+
+    11:
+      - act: PLANTEO
+        cod: 108
+        met: manual
+        tra: []
+        dep: null
+        hol: null
+        pro: []
+
+    12:
+      - act: DRENCH
+        cod: 106
+        met: drench
+        tra: [nutricion, plagas, enfermedades]
+        dep: 104
+        hol: 4w
+        pro: []
+
+      - act: SOLIDA NITROMAG
+        cod: 107
+        met: edafica
+        tra: [nutricion]
+        dep: 102
+        hol: 8w
+        pro: []
+
+    13:
+      - act: DRENCH
+        cod: 109
+        met: drench
+        tra: [nutricion, plagas, enfermedades]
+        dep: 108
+        hol: 2w
+        pro: []
+
+    15:
+      - act: SOLIDA STAR
+        cod: 110
+        met: edafica
+        tra: [nutricion]
+        dep: 108
+        hol: 4w
+        pro: []
+
+    19:
+      - act: PODA
+        cod: 111
+        met: manual
+        tra: [estimulacion]
+        dep: 108
+        hol: 8w
+        pro: []
+
+      - act: DRENCH
+        cod: 112
+        met: drench
+        tra: [nutricion, plagas, enfermedades]
+        dep: 109
+        hol: 6w
+        pro: []
+
+    20:
+      - act: FOLIAR COBRE
+        cod: 113
+        met: foliar
+        tra: [enfermedades, nutricion]
+        dep: 111
+        hol: 1w
+        pro: []
+
+    23:
+      - act: DRENCH
+        cod: 114
+        met: drench
+        tra: [nutricion, plagas, enfermedades]
+        dep: 112
+        hol: 4w
+        pro: []
+
+      - act: SOLIDA NITROMAG
+        cod: 115
+        met: edafica
+        tra: [nutricion]
+        dep: 110
+        hol: 8w
+        pro: []
+
+    24:
+      - act: PLANTEO
+        cod: 116
+        met: manual
+        tra: []
+        dep: null
+        hol: null
+        pro: []
+
+    26:
+      - act: DRENCH
+        cod: 117
+        met: drench
+        tra: [nutricion, plagas, enfermedades]
+        dep: 116
+        hol: 2w
+        pro: []
+
+    28:
+      - act: SOLIDA STAR
+        cod: 118
+        met: edafica
+        tra: [nutricion]
+        dep: 116
+        hol: 4w
+        pro: []
+
+    32:
+      - act: PODA
+        cod: 119
+        met: manual
+        tra: [estimulacion]
+        dep: 116
+        hol: 8w
+        pro: []
+
+      - act: DRENCH
+        cod: 120
+        met: drench
+        tra: [nutricion, plagas, enfermedades]
+        dep: 117
+        hol: 6w
+        pro: []
+
+    33:
+      - act: FOLIAR COBRE
+        cod: 121
+        met: foliar
+        tra: [enfermedades, nutricion]
+        dep: 119
+        hol: 1w
+        pro: []
+
+    36:
+      - act: DRENCH
+        cod: 122
+        met: drench
+        tra: [nutricion, plagas, enfermedades]
+        dep: 120
+        hol: 4w
+        pro: []
+
+      - act: SOLIDA NITROMAG
+        cod: 123
+        met: edafica
+        tra: [nutricion]
+        dep: 118
+        hol: 8w
+        pro: []
+
+- eta: desarrollo
+  sem:
+    15:
+      - act: FOLIAR CALCIO
+        cod: 200
+        met: foliar
+        tra: [nutricion]
+        dep: 106
+        hol: 3w
+        pro: []
+
+      - act: FOLIAR CURA
+        cod: 208
+        met: foliar
+        tra: [enfermedades, nutricion]
+        dep: null
+        hol: null
+        pro: []
+
+    18:
+      - act: FOLIAR D3
+        cod: 201
+        met: foliar
+        tra: [nutricion]
+        dep: 200
+        hol: 3w
+        pro: []
+
+    20:
+      - act: SOLIDA NITROMAG
+        cod: 202
+        met: edafica
+        tra: [nutricion]
+        dep: 107
+        hol: 8w
+        pro: []
+
+    21:
+      - act: FOLIAR CALCIO CPA+
+        cod: 203
+        met: foliar
+        tra: [nutricion, forzamiento]
+        dep: 201
+        hol: 3w
+        pro: []
+
+    23:
+      - act: FOLIAR D3 CPA
+        cod: 204
+        met: foliar
+        tra: [nutricion, forzamiento]
+        dep: 203
+        hol: 2w
+        pro: []
+
+    25:
+      - act: FOLIAR CALCIO CPA
+        cod: 205
+        met: foliar
+        tra: [nutricion, forzamiento]
+        dep: 204
+        hol: 2w
+        pro: []
+
+    26:
+      - act: FOLIAR CALCIO CPA+PGR
+        cod: 212
+        met: foliar
+        tra: [nutricion, forzamiento]
+        dep: 114
+        hol: 3w
+        pro: []
+
+    27:
+      - act: FOLIAR D3 CPA
+        cod: 206
+        met: foliar
+        tra: [nutricion, forzamiento]
+        dep: 205
+        hol: 2w
+        pro: []
+
+    28:
+      - act: SOLIDA ACTYVA
+        cod: 207
+        met: edafica
+        tra: [nutricion]
+        dep: 202
+        hol: 8w
+        pro: []
+
+    29:
+      - act: FOLIAR CALCIO CPA-
+        cod: 209
+        met: foliar
+        tra: [nutricion, forzamiento]
+        dep: 206
+        hol: 2w
+        pro: []
+
+      - act: FOLIAR D3 CPA+PGR
+        cod: 213
+        met: foliar
+        tra: [nutricion, forzamiento]
+        dep: 212
+        hol: 3w
+        pro: []
+
+    31:
+      - act: SOLIDA NITROMAG
+        cod: 214
+        met: edafica
+        tra: [nutricion]
+        dep: 115
+        hol: 8w
+        pro: []
+
+    32:
+      - act: FOLIAR D3 HADDAK
+        cod: 210
+        met: foliar
+        tra: [nutricion]
+        dep: 209
+        hol: 3w
+        pro: []
+
+      - act: FOLIAR CALCIO CPA+PGR
+        cod: 215
+        met: foliar
+        tra: [nutricion, forzamiento]
+        dep: 213
+        hol: 3w
+        pro: []
+
+    35:
+      - act: FOLIAR P3 HADDAK
+        cod: 211
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 210
+        hol: 3w
+        pro: []
+
+      - act: FOLIAR D3
+        cod: 216
+        met: foliar
+        tra: [nutricion]
+        dep: 215
+        hol: 3w
+        pro: []
+
+    38:
+      - act: FOLIAR CALCIO
+        cod: 217
+        met: foliar
+        tra: [nutricion]
+        dep: 216
+        hol: 3w
+        pro: []
+
+    39:
+      - act: FOLIAR D3
+        cod: 224
+        met: foliar
+        tra: [nutricion]
+        dep: 122
+        hol: 3w
+        pro: []
+
+    41:
+      - act: FOLIAR D3
+        cod: 218
+        met: foliar
+        tra: [nutricion]
+        dep: 217
+        hol: 3w
+        pro: []
+
+    42:
+      - act: FOLIAR D3
+        cod: 225
+        met: foliar
+        tra: [nutricion]
+        dep: 224
+        hol: 3w
+        pro: []
+
+    44:
+      - act: FOLIAR D3
+        cod: 219
+        met: foliar
+        tra: [nutricion]
+        dep: 218
+        hol: 3w
+        pro: []
+
+    45:
+      - act: FOLIAR D3
+        cod: 226
+        met: foliar
+        tra: [nutricion]
+        dep: 225
+        hol: 3w
+        pro: []
+
+    47:
+      - act: FOLIAR D3
+        cod: 220
+        met: foliar
+        tra: [nutricion]
+        dep: 219
+        hol: 3w
+        pro: []
+
+    48:
+      - act: FOLIAR D3
+        cod: 227
+        met: foliar
+        tra: [nutricion]
+        dep: 226
+        hol: 3w
+        pro: []
+
+    50:
+      - act: FOLIAR D3
+        cod: 221
+        met: foliar
+        tra: [nutricion]
+        dep: 220
+        hol: 3w
+        pro: []
+
+    51:
+      - act: FOLIAR D3
+        cod: 228
+        met: foliar
+        tra: [nutricion]
+        dep: 227
+        hol: 3w
+        pro: []
+
+    52:
+      - act: SOLIDA NITROMAG
+        cod: 229
+        met: edafica
+        tra: [nutricion]
+        dep: 123
+        hol: 16w
+        pro: []
+
+    53:
+      - act: FOLIAR D3
+        cod: 222
+        met: foliar
+        tra: [nutricion]
+        dep: 221
+        hol: 3w
+        pro: []
+
+    54:
+      - act: FOLIAR D3 PGR
+        cod: 230
+        met: foliar
+        tra: [nutricion]
+        dep: 228
+        hol: 3w
+        pro: []
+
+    56:
+      - act: FOLIAR D3
+        cod: 223
+        met: foliar
+        tra: [nutricion]
+        dep: 222
+        hol: 3w
+        pro: []
+
+    57:
+      - act: FOLIAR D3 PGR
+        cod: 231
+        met: foliar
+        tra: [nutricion]
+        dep: 230
+        hol: 3w
+        pro: []
+
+    60:
+      - act: FOLIAR D3
+        cod: 232
+        met: foliar
+        tra: [nutricion]
+        dep: 231
+        hol: 3w
+        pro: []
+
+    63:
+      - act: FOLIAR D3
+        cod: 233
+        met: foliar
+        tra: [nutricion]
+        dep: 232
+        hol: 3w
+        pro: []
+
+    66:
+      - act: FOLIAR D3
+        cod: 234
+        met: foliar
+        tra: [nutricion]
+        dep: 233
+        hol: 3w
+        pro: []
+
+    69:
+      - act: FOLIAR D3
+        cod: 235
+        met: foliar
+        tra: [nutricion]
+        dep: 234
+        hol: 3w
+        pro: []
+
+- eta: fructificacion
+  sem:
+    37:
+      - act: FORZAMIENTO
+        cod: 300
+        met: manual
+        tra: [forzamiento]
+        dep: null
+        hol: null
+        pro: []
+
+    38:
+      - act: FOLIAR HORMONA
+        cod: 301
+        met: foliar
+        tra: [hormonal, nutricion]
+        dep: 300
+        hol: 1w
+        pro: []
+
+    39:
+      - act: SOLIDA COMPLEX
+        cod: 302
+        met: edafica
+        tra: [nutricion]
+        dep: 300
+        hol: 2w
+        pro: []
+
+    40:
+      - act: FOLIAR HORMONA
+        cod: 303
+        met: foliar
+        tra: [hormonal, nutricion]
+        dep: 300
+        hol: 3w
+        pro: []
+
+    43:
+      - act: FOLIAR HORMONA
+        cod: 304
+        met: foliar
+        tra: [hormonal, nutricion]
+        dep: 300
+        hol: 6w
+        pro: []
+
+    45:
+      - act: FOLIAR P3
+        cod: 305
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 304
+        hol: 2w
+        pro: []
+
+    47:
+      - act: FOLIAR P3
+        cod: 306
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 305
+        hol: 2w
+        pro: []
+
+    49:
+      - act: FOLIAR P3
+        cod: 307
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 306
+        hol: 2w
+        pro: []
+
+      - act: BOLEADA
+        cod: 308
+        met: manual
+        tra: []
+        dep: 300
+        hol: 12w
+        pro: []
+
+    51:
+      - act: FOLIAR P3
+        cod: 309
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 307
+        hol: 2w
+        pro: []
+
+    53:
+      - act: FOLIAR P3
+        cod: 310
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 309
+        hol: 2w
+        pro: []
+
+    55:
+      - act: FOLIAR P3
+        cod: 311
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 310
+        hol: 2w
+        pro: []
+
+    57:
+      - act: COSECHA
+        cod: 312
+        met: manual
+        tra: []
+        dep: 300
+        hol: 20w
+        pro: []
+
+    58:
+      - act: FORZAMIENTO
+        cod: 313
+        met: manual
+        tra: [forzamiento]
+        dep: null
+        hol: null
+        pro: []
+
+    59:
+      - act: FOLIAR HORMONA
+        cod: 314
+        met: foliar
+        tra: [hormonal, nutricion]
+        dep: 313
+        hol: 1w
+        pro: []
+
+    60:
+      - act: SOLIDA COMPLEX
+        cod: 315
+        met: edafica
+        tra: [nutricion]
+        dep: 313
+        hol: 2w
+        pro: []
+
+    61:
+      - act: FOLIAR HORMONA
+        cod: 316
+        met: foliar
+        tra: [hormonal, nutricion]
+        dep: 313
+        hol: 3w
+        pro: []
+
+    64:
+      - act: FOLIAR HORMONA
+        cod: 317
+        met: foliar
+        tra: [hormonal, nutricion]
+        dep: 313
+        hol: 6w
+        pro: []
+
+    66:
+      - act: FOLIAR P3
+        cod: 318
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 317
+        hol: 2w
+        pro: []
+
+    68:
+      - act: FOLIAR P3
+        cod: 319
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 318
+        hol: 2w
+        pro: []
+
+    70:
+      - act: FOLIAR P3
+        cod: 320
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 319
+        hol: 2w
+        pro: []
+
+      - act: BOLEADA
+        cod: 321
+        met: manual
+        tra: []
+        dep: 313
+        hol: 12w
+        pro: []
+
+    71:
+      - act: FORZAMIENTO
+        cod: 326
+        met: manual
+        tra: [forzamiento]
+        dep: null
+        hol: null
+        pro: []
+
+    72:
+      - act: FOLIAR P3
+        cod: 322
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 320
+        hol: 2w
+        pro: []
+
+      - act: FOLIAR HORMONA
+        cod: 327
+        met: foliar
+        tra: [hormonal, nutricion]
+        dep: 326
+        hol: 1w
+        pro: []
+
+    73:
+      - act: SOLIDA COMPLEX
+        cod: 328
+        met: edafica
+        tra: [nutricion]
+        dep: 326
+        hol: 2w
+        pro: []
+
+    74:
+      - act: FOLIAR P3
+        cod: 323
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 322
+        hol: 2w
+        pro: []
+
+      - act: FOLIAR HORMONA
+        cod: 329
+        met: foliar
+        tra: [hormonal, nutricion]
+        dep: 326
+        hol: 3w
+        pro: []
+
+    76:
+      - act: FOLIAR P3
+        cod: 324
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 323
+        hol: 2w
+        pro: []
+
+    77:
+      - act: FOLIAR HORMONA
+        cod: 330
+        met: foliar
+        tra: [hormonal, nutricion]
+        dep: 326
+        hol: 6w
+        pro: []
+
+    78:
+      - act: COSECHA
+        cod: 325
+        met: manual
+        tra: []
+        dep: 313
+        hol: 20w
+        pro: []
+
+    79:
+      - act: FOLIAR P3
+        cod: 331
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 330
+        hol: 2w
+        pro: []
+
+    81:
+      - act: FOLIAR P3
+        cod: 332
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 331
+        hol: 2w
+        pro: []
+
+    83:
+      - act: FOLIAR P3
+        cod: 333
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 332
+        hol: 2w
+        pro: []
+
+      - act: BOLEADA
+        cod: 334
+        met: manual
+        tra: []
+        dep: 326
+        hol: 12w
+        pro: []
+
+    85:
+      - act: FOLIAR P3
+        cod: 335
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 333
+        hol: 2w
+        pro: []
+
+    87:
+      - act: FOLIAR P3
+        cod: 336
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 335
+        hol: 2w
+        pro: []
+
+    89:
+      - act: FOLIAR P3
+        cod: 337
+        met: foliar
+        tra: [nutricion, resistencia]
+        dep: 336
+        hol: 2w
+        pro: []
+
+    91:
+      - act: COSECHA
+        cod: 338
+        met: manual
+        tra: []
+        dep: 326
+        hol: 20w
+        pro: []
+
